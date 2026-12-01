@@ -653,13 +653,12 @@
  "items": [
   {
    "id": "da4ed0405a",
-   "name": "",
-   "category": "",
-   "avatar": "",
-   "thumbnail": "",
+   "name": "🎓 𝐒𝐭. 𝐁𝐥𝐚𝐢𝐫 🎓",
+   "category": "Clothes",
+   "avatar": "Milltina, Shinano",
+   "thumbnail": "assets/img/booth_8634026.webp",
    "broadcast_available": false,
-   "product_link": "https://booth.pm/ko/items/8634026",
-   "pending": true
+   "product_link": "https://booth.pm/ko/items/8634026"
   },
   {
    "id": "57cc31b937",
