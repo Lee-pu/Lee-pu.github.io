@@ -653,23 +653,21 @@
  "items": [
   {
    "id": "1fa950c3a3",
-   "name": "",
-   "category": "",
+   "name": "【24アバター対応】⛓️🚨『Chained UP : FREEZE !』 👮‍♀ #Libero_Boutique",
+   "category": "Clothes",
    "avatar": "",
-   "thumbnail": "",
+   "thumbnail": "assets/img/booth_8355832.webp",
    "broadcast_available": false,
-   "product_link": "https://booth.pm/ko/items/8355832",
-   "pending": true
+   "product_link": "https://booth.pm/ko/items/8355832"
   },
   {
    "id": "db69754a6f",
-   "name": "",
-   "category": "",
-   "avatar": "",
-   "thumbnail": "",
+   "name": "HAIR_1 ひめカット",
+   "category": "Hair",
+   "avatar": "Manuka, Mayo, Shinano",
+   "thumbnail": "assets/img/booth_9229932.webp",
    "broadcast_available": false,
-   "product_link": "https://booth.pm/ko/items/9229932",
-   "pending": true
+   "product_link": "https://booth.pm/ko/items/9229932"
   },
   {
    "id": "0ac06861fd",
