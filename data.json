@@ -652,6 +652,16 @@
  ],
  "items": [
   {
+   "id": "a69d905e2b",
+   "name": "",
+   "category": "Hair",
+   "avatar": "",
+   "thumbnail": "",
+   "broadcast_available": false,
+   "product_link": "https://booth.pm/ko/items/8888127",
+   "pending": true
+  },
+  {
    "id": "db76d69cc2",
    "name": "✠漆黒セレナーデ✠棺移動ギミック付き【17Avatar対応】",
    "category": "Clothes",
