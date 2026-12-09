@@ -92,13 +92,20 @@ def guess_category(name, booth_cat, known):
     return ", ".join(found)
 
 
+def abc_key(s):
+    """아바타 이름 정렬: 영어·숫자(abc) → 한글(ㄱㄴㄷ) → 나머지, 대소문자 구분 없이."""
+    c = s[:1]
+    rank = 0 if re.match(r"[A-Za-z0-9]", c) else 1 if re.match(r"[\u1100-\u11ff\u3131-\u318e\uac00-\ud7a3]", c) else 2
+    return (rank, s.casefold())
+
+
 def guess_avatars(text, known):
     low, out = text.lower(), []
     for av in known:
         latin = re.search(rf"(?<![a-z]){re.escape(av.lower())}(?![a-z])", low)
         if latin or any(k in text for k in AVATAR_ALIASES.get(av.lower(), [])):
             out.append(av)
-    return ", ".join(out)
+    return ", ".join(sorted(out, key=abc_key))
 
 
 def main():

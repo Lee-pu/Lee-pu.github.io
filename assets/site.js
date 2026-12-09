@@ -10,6 +10,11 @@
   const list = v => (Array.isArray(v) ? v : String(v || "").split(",")).map((x => String(x).trim())).filter(Boolean);
   const safe = u => /^(https?:\/\/|\.?\/|assets\/|mailto:)/i.test(u || "") ? u : "#";
   const ko = (a, b) => a.localeCompare(b, "ko");
+  const abcRank = s => /^[a-z0-9]/i.test(s) ? 0 : /^[\u1100-\u11ff\u3131-\u318e\uac00-\ud7a3]/.test(s) ? 1 : 2;
+  const abc = (a, b) => abcRank(a) - abcRank(b) || a.localeCompare(b, abcRank(a) === 1 ? "ko" : "en", {
+    sensitivity: "base",
+    numeric: true
+  });
   const ytId = u => ((u || "").match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/|live\/)|youtu\.be\/)([\w-]{6,})/) || [])[1] || "";
   const isShort = u => /youtube\.com\/shorts\//.test(u || "");
   const IMGERR = `onerror="this.style.visibility='hidden'"`;
@@ -227,6 +232,7 @@
     list: list,
     safe: safe,
     ko: ko,
+    abc: abc,
     ytId: ytId,
     isShort: isShort,
     IMGERR: IMGERR,
