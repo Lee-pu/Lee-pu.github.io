@@ -653,23 +653,21 @@
  "items": [
   {
    "id": "c0c5f1353f",
-   "name": "",
-   "category": "",
-   "avatar": "",
-   "thumbnail": "",
+   "name": "HAIR 18 // ⯌ SALE ⯌ 800円 → 650円",
+   "category": "Hair",
+   "avatar": "Airi, Mayo, Milltina, Misaki, Shinano",
+   "thumbnail": "assets/img/booth_8852118.webp",
    "broadcast_available": false,
-   "product_link": "https://poopstore.booth.pm/items/8852118",
-   "pending": true
+   "product_link": "https://poopstore.booth.pm/items/8852118"
   },
   {
    "id": "b47c659473",
-   "name": "",
-   "category": "",
-   "avatar": "",
-   "thumbnail": "",
+   "name": "【18アバター対応】AMAIRO HAIR",
+   "category": "Hair",
+   "avatar": "Airi, Kipfel, Manuka, Mayo, Milfy, Misaki, Shinano, Sio",
+   "thumbnail": "assets/img/booth_8957458.webp",
    "broadcast_available": false,
-   "product_link": "https://ssugana.booth.pm/items/8957458",
-   "pending": true
+   "product_link": "https://ssugana.booth.pm/items/8957458"
   },
   {
    "id": "fd658f77ea",
