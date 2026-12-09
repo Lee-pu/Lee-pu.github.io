@@ -682,7 +682,7 @@
    "id": "db69754a6f",
    "name": "HAIR_1 ひめカット",
    "category": "Hair",
-   "avatar": "Manuka, Mayo, Shinano",
+   "avatar": "Manuka, Mayo, Shinano, Sio",
    "thumbnail": "assets/img/booth_9229932.webp",
    "broadcast_available": false,
    "product_link": "https://booth.pm/ko/items/9229932"
@@ -826,7 +826,7 @@
    "id": "d45939b6b7",
    "name": "【12 avatars】【VRC Hair】♥ Lozy Hair ♥",
    "category": "Hair",
-   "avatar": "Airi, Manuka, Mayo, Milfy, Milltina, Shinano, Sio, Eku",
+   "avatar": "Airi, Manuka, Mayo, Milfy, Milltina, Shinano, Sio",
    "thumbnail": "assets/img/d27103838d55.jpg",
    "product_link": "https://booth.pm/ko/items/8013601",
    "broadcast_available": false
@@ -862,7 +862,7 @@
    "id": "8f97056ff5",
    "name": "【 Messy Side Pony Hair 】",
    "category": "Hair",
-   "avatar": "Airi, Manuka, Milfy, Milltina, Shinano, Sio, Mayo ",
+   "avatar": "Airi, Manuka, Milfy, Milltina, Shinano, Sio, Mayo, Misaki",
    "thumbnail": "assets/img/9661c18d6350.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/8720832"
@@ -934,7 +934,7 @@
    "id": "e56f4c2a81",
    "name": "【VRC想定】Deer Bloom Long Hair",
    "category": "Hair",
-   "avatar": "Mayo, Airi, Manuka, Shinano, Milfy",
+   "avatar": "Mayo, Airi, Manuka, Shinano, Milfy, Milltina, Sio",
    "thumbnail": "assets/img/dac7c5c695b6.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/8524766"
@@ -961,7 +961,7 @@
    "id": "1a6fe889db",
    "name": "【VRC想定】Rabby Long Hair",
    "category": "Hair",
-   "avatar": "Mayo, Milfy, Manuka, Airi, Shinano, Milltina",
+   "avatar": "Mayo, Milfy, Manuka, Airi, Shinano, Milltina, Sio",
    "thumbnail": "assets/img/95b304c544ab.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/8713582"
@@ -979,7 +979,7 @@
    "id": "4e58c59eb3",
    "name": "🍬Happy Pop Lollipop🍬【29アバター対応】",
    "category": "Clothes",
-   "avatar": "Milfy, Eku",
+   "avatar": "Milfy",
    "thumbnail": "assets/img/06057c468738.jpg",
    "broadcast_available": true,
    "product_link": "https://tempasta.booth.pm/items/5152681"
@@ -997,7 +997,7 @@
    "id": "18685ff630",
    "name": "【12アバター対応】 Twin Lolipop Buns🍬",
    "category": "Hair",
-   "avatar": "Shinano, Manuka, Airi, Milltina, Mayo, Milfy",
+   "avatar": "Shinano, Manuka, Airi, Milltina, Mayo, Milfy, Sio",
    "thumbnail": "assets/img/835dd9a1abd3.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/8621408"
@@ -1015,7 +1015,7 @@
    "id": "bfbe80362e",
    "name": "[8人] Peppy Twintail🎀",
    "category": "Hair",
-   "avatar": "Airi, Manuka, Mayo, Milfy, Milltina, Shinano",
+   "avatar": "Airi, Manuka, Mayo, Milfy, Milltina, Shinano, Sio",
    "thumbnail": "assets/img/776cc24942b1.webp",
    "broadcast_available": true,
    "product_link": "https://koubly.booth.pm/items/8675251"
@@ -1033,7 +1033,7 @@
    "id": "37c7fbec4a",
    "name": "[VRC] 🎉6000フォロワー感謝🎉 20 アバター対応 [Nyamori]",
    "category": "Clothes",
-   "avatar": "Airi, Manuka, Milfy, Milltina, Shinano, Kipfel, Mayo, Fyuett",
+   "avatar": "Airi, Manuka, Milfy, Milltina, Shinano, Mayo, Fyuett",
    "thumbnail": "assets/img/782ecf8c87f1.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/7542812"
@@ -1150,7 +1150,7 @@
    "id": "0ae3dfd385",
    "name": "【14 avatars】【VRC Hair】♥ Maro_Hair ♥",
    "category": "Hair",
-   "avatar": "Airi, Manuka, Mayo, Milfy, Milltina, Shinano",
+   "avatar": "Airi, Manuka, Mayo, Milfy, Milltina, Shinano, Sio",
    "thumbnail": "assets/img/a094b1c367c4.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/7851601"
@@ -1159,7 +1159,7 @@
    "id": "b38e571b12",
    "name": "【9アバター対応】✨Heritage_Chic_Hair✨",
    "category": "Hair",
-   "avatar": "Shinano, Airi, Manuka",
+   "avatar": "Shinano, Airi, Manuka, Sio",
    "thumbnail": "assets/img/5471127438c0.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/6269245"
@@ -1240,7 +1240,7 @@
    "id": "c7c1227576",
    "name": "🌸きさらぎ幼稚園 えんぷくセット🌸 【10アバター対応】",
    "category": "Clothes",
-   "avatar": "Mamehinata",
+   "avatar": "",
    "thumbnail": "assets/img/e4e3c7ac8ffa.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/8051660"
@@ -1258,7 +1258,7 @@
    "id": "b095270753",
    "name": "【3D髪型】 🎀あいどるついん🎤【6アバター対応】",
    "category": "Hair",
-   "avatar": "Kipfel",
+   "avatar": "",
    "thumbnail": "assets/img/98afabdb4129.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/7854364"
@@ -1303,7 +1303,7 @@
    "id": "1aa9a088f3",
    "name": "【9アバター対応】 Pudoru Bob",
    "category": "Hair",
-   "avatar": "Manuka, Shinano, Airi, Milfy, Kipfel",
+   "avatar": "Manuka, Shinano, Airi, Milfy",
    "thumbnail": "assets/img/f96e646c091b.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/6773227"
@@ -1321,7 +1321,7 @@
    "id": "39e9bacf7b",
    "name": "【13アバター対応】Little Bunny Twintail🐰",
    "category": "Hair",
-   "avatar": "Manuka, Shinano, Airi, Milfy, Milltina",
+   "avatar": "Manuka, Shinano, Airi, Milfy, Milltina, Sio",
    "thumbnail": "assets/img/11a39e156bab.jpg",
    "broadcast_available": true,
    "product_link": "https://sourflavor.booth.pm/items/7322709"
@@ -1330,7 +1330,7 @@
    "id": "586ff3cfb1",
    "name": "【12アバター対応】 2way Tereru Hair",
    "category": "Hair",
-   "avatar": "Manuka, Shinano, Airi, Milfy, Milltina",
+   "avatar": "Manuka, Shinano, Airi, Milfy, Milltina, Mayo, Sio",
    "thumbnail": "assets/img/def9f60dbe67.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/7086882"
@@ -1348,7 +1348,7 @@
    "id": "7669550808",
    "name": "【9アバター対応】 Lovely Wavy Hair💗",
    "category": "Hair",
-   "avatar": "Manuka, Shinano, Airi",
+   "avatar": "Manuka, Shinano, Airi, Mayo, Sio",
    "thumbnail": "assets/img/5a4d55fe0f4d.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/6724559"
@@ -1357,7 +1357,7 @@
    "id": "be0a774946",
    "name": "【12アバター対応】Half-up Goth Twin💀",
    "category": "Hair",
-   "avatar": "Manuka, Shinano, Airi, Milfy, Milltina",
+   "avatar": "Manuka, Shinano, Airi, Milfy, Milltina, Mayo, Sio",
    "thumbnail": "assets/img/3b651d7eb104.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/7164970"
@@ -1564,7 +1564,7 @@
    "id": "15d0a2c17e",
    "name": "【VRC Hair】Serene_Hair",
    "category": "Hair",
-   "avatar": "Airi, Manuka, Shinano",
+   "avatar": "Airi, Manuka, Shinano, Sio",
    "thumbnail": "assets/img/9f3b7ed192ea.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/6493713"
@@ -1600,7 +1600,7 @@
    "id": "1639730552",
    "name": "[VRC] 11 アバター対応 [ふにゃこ (Funyako)]",
    "category": "Clothes",
-   "avatar": "Shinano, Manuka, Milfy, Kipfel",
+   "avatar": "Shinano, Manuka, Milfy",
    "thumbnail": "assets/img/29b8e7e96f33.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/7132208"
@@ -1672,7 +1672,7 @@
    "id": "ea529d85c2",
    "name": "【 𝘿𝙖𝙮 𝙇𝙖𝙮𝙚𝙧𝙚𝙙 𝘾𝙪𝙩 𝙃𝙖𝙞𝙧 】",
    "category": "Hair",
-   "avatar": "Manuka, Airi, Shinano, Milfy, Milltina, Mayo",
+   "avatar": "Manuka, Airi, Shinano, Milfy, Milltina, Mayo, Sio",
    "thumbnail": "assets/img/18df530bdbf1.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/7254250"
@@ -1717,7 +1717,7 @@
    "id": "c5e1d01681",
    "name": "【20アバター対応】Chewing Rush🫧",
    "category": "Clothes",
-   "avatar": "Milltina, Shinano, Airi, Manuka, Milfy, Kipfel",
+   "avatar": "Milltina, Shinano, Airi, Manuka, Milfy",
    "thumbnail": "assets/img/f8a765e5a043.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/7435582"
@@ -1735,7 +1735,7 @@
    "id": "a75dc49f0d",
    "name": "【8 ⊳ 12アバター対応】 Onemu Girl Hair [REMAKE]",
    "category": "Hair",
-   "avatar": "Manuka, Shinano, Airi, Milfy, Milltina, Kipfel",
+   "avatar": "Manuka, Shinano, Airi, Milfy, Milltina, Mayo, Sio",
    "thumbnail": "assets/img/19b697955d7f.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/6868847"
@@ -1771,7 +1771,7 @@
    "id": "894f577b7c",
    "name": "🔥DAY OFF🔥 [25Avatars]",
    "category": "Clothes",
-   "avatar": "Manuka, Shinano, Milfy, Milltina, Kipfel, Airi, Mayo",
+   "avatar": "Manuka, Shinano, Milfy, Milltina, Airi, Mayo",
    "thumbnail": "assets/img/a5b36d346257.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/7638986"
@@ -1807,7 +1807,7 @@
    "id": "71f6c9acf2",
    "name": "✨Animation✨【♥Snow Kid♥】 【18 avatars】",
    "category": "Clothes",
-   "avatar": "Manuka, Airi, Shinano, Kipfel, Milltina, Milfy",
+   "avatar": "Manuka, Airi, Shinano, Milltina, Milfy",
    "thumbnail": "assets/img/d35542670178.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/6495255"
@@ -1870,7 +1870,7 @@
    "id": "f66b64ce21",
    "name": "❰Setup❱ 14アバター対応 Set_013 PoPo mustang",
    "category": "Clothes",
-   "avatar": "Manuka, Shinano, Airi, Milfy, Milltina, Kipfel",
+   "avatar": "Manuka, Shinano, Airi, Milfy, Milltina",
    "thumbnail": "assets/img/10f72a54ac34.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/7779348"
@@ -1924,7 +1924,7 @@
    "id": "2928727cd4",
    "name": "Cutie Double Pony🦡【9アバター対応】",
    "category": "Hair",
-   "avatar": "Manuka, Shinano, Airi, Kipfel",
+   "avatar": "Manuka, Shinano, Airi",
    "thumbnail": "assets/img/c27bb7b864cd.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/6685697"
@@ -2023,7 +2023,7 @@
    "id": "b850ecd746",
    "name": "Layered Smooth Long Hair【17アバター対応】",
    "category": "Hair",
-   "avatar": "Shinano, Milltina, Manuka, Milfy",
+   "avatar": "Shinano, Milltina, Manuka, Milfy, Sio",
    "thumbnail": "assets/img/d7874c56342a.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/8178849"
@@ -2032,7 +2032,7 @@
    "id": "040d40f356",
    "name": "【13アバター対応】 Wavy Ponytail",
    "category": "Hair",
-   "avatar": "Manuka, Shinano, Airi, Milltina, Mayo, Milfy",
+   "avatar": "Manuka, Shinano, Airi, Milltina, Mayo, Milfy, Sio",
    "thumbnail": "assets/img/580bc07fed11.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/7927459"
@@ -2077,7 +2077,7 @@
    "id": "66b82b3326",
    "name": "【無料】Milsy-ミルシィー-【二周年記念】",
    "category": "Clothes",
-   "avatar": "Manuka, Shinano, Milfy, Milltina",
+   "avatar": "Manuka, Shinano, Milfy, Milltina, Sio",
    "thumbnail": "assets/img/9182133644c1.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/7717360"
@@ -2086,7 +2086,7 @@
    "id": "f848a5ab41",
    "name": "★Purr Nocturne Hair ★【PB】【10 Avatars】",
    "category": "Hair",
-   "avatar": "Milltina, Milfy, Manuka, Shinano, Airi",
+   "avatar": "Milltina, Milfy, Manuka, Shinano, Airi, Sio",
    "thumbnail": "assets/img/1053b88d171e.jpg",
    "broadcast_available": true,
    "product_link": "https://yune-yune.booth.pm/items/7390821"
@@ -2104,7 +2104,7 @@
    "id": "9cab1f682a",
    "name": "[11アバター] Doughnut Ribbon Hair",
    "category": "Hair",
-   "avatar": "Manuka, Shinano, Kipfel",
+   "avatar": "Manuka, Shinano, Sio",
    "thumbnail": "assets/img/d86a9e26eb2f.jpg",
    "broadcast_available": true,
    "product_link": "https://toyopop.booth.pm/items/6221496"
@@ -2122,7 +2122,7 @@
    "id": "adf1703125",
    "name": "【11 avatars】【VRC Hair】♥ Nova_Hair ♥",
    "category": "Hair",
-   "avatar": "Airi, Manuka, Milfy, Milltina, Shinano",
+   "avatar": "Airi, Manuka, Milfy, Milltina, Shinano, Sio",
    "thumbnail": "assets/img/1ac56060c413.jpg",
    "broadcast_available": true,
    "product_link": "https://joe61.booth.pm/items/6715750"
@@ -2158,7 +2158,7 @@
    "id": "30a3691e85",
    "name": "【19アバター対応】Wolf Float Hair",
    "category": "Hair",
-   "avatar": "Shinano, Manuka, Milltina, Milfy, Airi, Mayo",
+   "avatar": "Shinano, Manuka, Milltina, Milfy, Airi, Mayo, Misaki",
    "thumbnail": "assets/img/6bce2ded9348.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/6467347"
@@ -2248,7 +2248,7 @@
    "id": "5b398648fa",
    "name": "【10 avatars】【VRC Hair】♥ Ivy_Hair ♥",
    "category": "Hair",
-   "avatar": "Airi, Manuka, Milfy, Milltina, Shinano",
+   "avatar": "Airi, Manuka, Milfy, Milltina, Shinano, Sio",
    "thumbnail": "assets/img/97e815866180.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/6537462"
@@ -2320,7 +2320,7 @@
    "id": "012770a2fc",
    "name": "【9 avatars】【VRC Hair】♥ Muffin_Hair ♥",
    "category": "Hair",
-   "avatar": "Airi, Manuka, Shinano",
+   "avatar": "Airi, Manuka, Shinano, Sio",
    "thumbnail": "assets/img/a0f744d07786.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/6193199"
@@ -2338,7 +2338,7 @@
    "id": "c2ed1723c0",
    "name": "【Layered hush cut Hair】",
    "category": "Hair",
-   "avatar": "Manuka, Shinano, Milltina, Mayo",
+   "avatar": "Manuka, Shinano, Milltina, Mayo, Sio",
    "thumbnail": "assets/img/a449c9006d35.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/5213334"
@@ -2383,7 +2383,7 @@
    "id": "77c73c6448",
    "name": "✨【8アバター対応】 Mai Ponytail Hair",
    "category": "Hair",
-   "avatar": "Milltina, Manuka, Shinano",
+   "avatar": "Milltina, Manuka, Shinano, Sio",
    "thumbnail": "assets/img/30e9a6cf80f6.jpg",
    "broadcast_available": true,
    "product_link": "https://booth.pm/ko/items/6687021"
@@ -2428,7 +2428,7 @@
    "id": "8c1bb7ba5e",
    "name": "[2026 World Cup] K - Soccer Uniform",
    "category": "Clothes",
-   "avatar": "Airi, Manuka, Mayo, Milfy, Shinano",
+   "avatar": "Airi, Manuka, Mayo, Milfy, Shinano, Sio",
    "thumbnail": "assets/img/6821bed1065a.jpg",
    "broadcast_available": false,
    "product_link": "https://booth.pm/ko/items/8504900"
@@ -2464,7 +2464,7 @@
    "id": "a2dc98ebe5",
    "name": "✨【9アバター対応】 Toko Twintail Hair",
    "category": "Hair",
-   "avatar": "Milfy, Milltina, Manuka, Shinano",
+   "avatar": "Milfy, Milltina, Manuka, Shinano, Sio",
    "thumbnail": "assets/img/e9255d36f08d.jpg",
    "broadcast_available": true,
    "product_link": "https://danastudio.booth.pm/items/6738143"
