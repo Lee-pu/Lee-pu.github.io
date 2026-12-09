@@ -701,6 +701,11 @@ ol.steps b {
   }[c])));
   const list = v => (Array.isArray(v) ? v : String(v || "").split(",")).map((x => String(x).trim())).filter(Boolean);
   const ko = (a, b) => a.localeCompare(b, "ko");
+  const abcRank = s => /^[a-z0-9]/i.test(s) ? 0 : /^[\u1100-\u11ff\u3131-\u318e\uac00-\ud7a3]/.test(s) ? 1 : 2;
+  const abc = (a, b) => abcRank(a) - abcRank(b) || a.localeCompare(b, abcRank(a) === 1 ? "ko" : "en", {
+    sensitivity: "base",
+    numeric: true
+  });
   const uid = () => Math.random().toString(16).slice(2, 12);
   const today = () => {
     const d = new Date;
@@ -1283,7 +1288,7 @@ ol.steps b {
       arr.forEach((x => m.has(x.toLowerCase()) || m.set(x.toLowerCase(), x)));
       return [ ...m.values() ].sort(ko);
     };
-    const cats = uniq(D.items.flatMap((i => list(i.category)))), avs = uniq(D.items.flatMap((i => list(i.avatar))));
+    const cats = uniq(D.items.flatMap((i => list(i.category)))), avs = uniq(D.items.flatMap((i => list(i.avatar)))).sort(abc);
     const rows = D.items.filter((i => (!q || (i.name || i.product_link || "").toLowerCase().includes(q)) && has(list(i.category), I.cat) && has(list(i.avatar), I.av)));
     [ ...SEL ].forEach((id => {
       if (!D.items.some((x => x.id === id))) SEL.delete(id);
@@ -1291,7 +1296,7 @@ ol.steps b {
     const allOn = rows.length > 0 && rows.every((i => SEL.has(i.id)));
     const waiting = !LOCAL && D.items.some((i => i.pending));
     const opt = (arr, cur, all) => `<option value="">${all}</option>` + arr.map((x => `<option ${cur.toLowerCase() === x.toLowerCase() ? "selected" : ""}>${esc(x)}</option>`)).join("");
-    $("page").innerHTML = `\n    <div class="head"><div class="min0"><h1>아이템 <span class="sub" style="font-size:14px">${D.items.length}개</span></h1></div>\n      <div class="right"><button class="btn primary" id="i-add">+ 아이템 추가</button></div></div>\n    ${waiting ? `<div class="panel" style="margin-bottom:12px;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="pill warn">BOOTH 정보 채우는 중</span><span class="sub" style="margin:0;flex:1;min-width:200px">보통 1분 안에 끝나요. 끝나면 새로고침을 눌러 확인하세요.</span><button class="btn sm" id="i-reload">새로고침</button></div>` : ""}\n    <div class="inline" style="flex-wrap:wrap;margin-bottom:12px;align-items:center">\n      <input id="i-q" class="field search" style="flex:1 1 200px" type="search" placeholder="이름 검색" aria-label="이름 검색" value="${esc(I.q)}">\n      <select id="i-cat" class="field" style="flex:0 1 170px" aria-label="카테고리">${opt(cats, I.cat, "전체 카테고리")}</select>\n      <select id="i-av" class="field" style="flex:0 1 170px" aria-label="아바타">${opt(avs, I.av, "전체 아바타")}</select>\n    </div>\n    <div class="panel" style="padding:10px 14px;margin-bottom:10px;display:flex;gap:12px;align-items:center;flex-wrap:wrap">\n      <label class="switch" style="font-weight:600"><input type="checkbox" id="i-all" ${allOn ? "checked" : ""}>보이는 ${rows.length}개 전체 선택</label>\n      <span class="sub" style="margin:0">${SEL.size ? `${SEL.size}개 선택됨` : "지울 아이템을 체크하세요"}</span>\n      <span style="margin-left:auto;display:flex;gap:6px">${SEL.size ? `<button class="btn sm" id="i-none">선택 해제</button><button class="btn sm danger" id="i-delsel">선택한 ${SEL.size}개 삭제</button>` : ""}</span>\n    </div>\n    <div class="list">${rows.length ? rows.map((i => `\n      <div class="row sel"><input type="checkbox" data-sel="${i.id}" ${SEL.has(i.id) ? "checked" : ""} aria-label="선택" style="width:18px;height:18px;accent-color:var(--accent)">\n        <div class="th">${imgTag(i.thumbnail)}</div>\n        <div class="min0"><div class="t">${esc(i.name || i.product_link || "(이름 없음)")}</div>\n          <div class="m">${i.pending ? `<span class="pill warn">${LOCAL ? "올린 뒤 자동 채움" : "BOOTH 정보 채우는 중"}</span>` : ""}${i.fill_error ? `<span class="pill bad" title="${esc(i.fill_error)}">자동 채우기 실패 · 직접 입력</span>` : ""}\n            ${list(i.category).map((c => `<span class="cat">${esc(c)}</span>`)).join("")}${list(i.avatar).map((a => `<span class="pill">${esc(a)}</span>`)).join("")}${i.broadcast_available ? `<span class="pill ok">방송 가능</span>` : ""}</div></div>\n        <div class="acts"><button class="btn sm" data-edit="${i.id}">수정</button><button class="btn sm danger" data-del="${i.id}">삭제</button></div></div>`)).join("") : `<p class="empty">조건에 맞는 아이템이 없어요</p>`}</div>`;
+    $("page").innerHTML = `\n    <div class="head"><div class="min0"><h1>아이템 <span class="sub" style="font-size:14px">${D.items.length}개</span></h1></div>\n      <div class="right"><button class="btn primary" id="i-add">+ 아이템 추가</button></div></div>\n    ${waiting ? `<div class="panel" style="margin-bottom:12px;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="pill warn">BOOTH 정보 채우는 중</span><span class="sub" style="margin:0;flex:1;min-width:200px">보통 1분 안에 끝나요. 끝나면 새로고침을 눌러 확인하세요.</span><button class="btn sm" id="i-reload">새로고침</button></div>` : ""}\n    <div class="inline" style="flex-wrap:wrap;margin-bottom:12px;align-items:center">\n      <input id="i-q" class="field search" style="flex:1 1 200px" type="search" placeholder="이름 검색" aria-label="이름 검색" value="${esc(I.q)}">\n      <select id="i-cat" class="field" style="flex:0 1 170px" aria-label="카테고리">${opt(cats, I.cat, "전체 카테고리")}</select>\n      <select id="i-av" class="field" style="flex:0 1 170px" aria-label="아바타">${opt(avs, I.av, "전체 아바타")}</select>\n    </div>\n    <div class="panel" style="padding:10px 14px;margin-bottom:10px;display:flex;gap:12px;align-items:center;flex-wrap:wrap">\n      <label class="switch" style="font-weight:600"><input type="checkbox" id="i-all" ${allOn ? "checked" : ""}>보이는 ${rows.length}개 전체 선택</label>\n      <span class="sub" style="margin:0">${SEL.size ? `${SEL.size}개 선택됨` : "지울 아이템을 체크하세요"}</span>\n      <span style="margin-left:auto;display:flex;gap:6px">${SEL.size ? `<button class="btn sm" id="i-none">선택 해제</button><button class="btn sm danger" id="i-delsel">선택한 ${SEL.size}개 삭제</button>` : ""}</span>\n    </div>\n    <div class="list">${rows.length ? rows.map((i => `\n      <div class="row sel"><input type="checkbox" data-sel="${i.id}" ${SEL.has(i.id) ? "checked" : ""} aria-label="선택" style="width:18px;height:18px;accent-color:var(--accent)">\n        <div class="th">${imgTag(i.thumbnail)}</div>\n        <div class="min0"><div class="t">${esc(i.name || i.product_link || "(이름 없음)")}</div>\n          <div class="m">${i.pending ? `<span class="pill warn">${LOCAL ? "올린 뒤 자동 채움" : "BOOTH 정보 채우는 중"}</span>` : ""}${i.fill_error ? `<span class="pill bad" title="${esc(i.fill_error)}">자동 채우기 실패 · 직접 입력</span>` : ""}\n            ${list(i.category).map((c => `<span class="cat">${esc(c)}</span>`)).join("")}${list(i.avatar).sort(abc).map((a => `<span class="pill">${esc(a)}</span>`)).join("")}${i.broadcast_available ? `<span class="pill ok">방송 가능</span>` : ""}</div></div>\n        <div class="acts"><button class="btn sm" data-edit="${i.id}">수정</button><button class="btn sm danger" data-del="${i.id}">삭제</button></div></div>`)).join("") : `<p class="empty">조건에 맞는 아이템이 없어요</p>`}</div>`;
     $("i-q").oninput = e => {
       I.q = e.target.value;
       const pos = e.target.selectionStart;
@@ -1835,7 +1840,7 @@ ol.steps b {
     const it = id ? D.items.find((x => x.id === id)) : null;
     UP = {};
     const cats = [ ...new Set([ ...ITEM_CATS, ...D.items.flatMap((i => list(i.category))) ]) ];
-    const avs = [ ...new Set(D.items.flatMap((i => list(i.avatar))).map((a => a.toLowerCase()))) ].map((l => D.items.flatMap((i => list(i.avatar))).find((a => a.toLowerCase() === l)))).sort(ko);
+    const avs = [ ...new Set(D.items.flatMap((i => list(i.avatar))).map((a => a.toLowerCase()))) ].map((l => D.items.flatMap((i => list(i.avatar))).find((a => a.toLowerCase() === l)))).sort(abc);
     F = {
       id: id,
       cats: list(it?.category),
@@ -1845,7 +1850,7 @@ ol.steps b {
     openDlg(`<div class="dlg">\n    <h2>${id ? "아이템 수정" : "아이템 추가"}</h2>\n    <div><label class="lbl" for="if-link">BOOTH 상품 링크</label><input id="if-link" class="field" value="${esc(it?.product_link || "")}" placeholder="https://booth.pm/ko/items/12345">\n      <div class="hint">이름이나 썸네일을 비워 두고 등록하면 BOOTH에서 자동으로 채워요 (1분쯤). 카테고리·아바타도 비어 있으면 상품 정보를 보고 추측해서 채워요.</div></div>\n    <div><label class="lbl" for="if-name">이름 <span class="hint" style="display:inline">(비우면 자동)</span></label><input id="if-name" class="field" value="${esc(it?.name || "")}"></div>\n    <div><span class="lbl">카테고리</span><div class="chips" id="if-cats"></div></div>\n    <div><span class="lbl">아바타</span><div class="chips" id="if-avs"></div>\n      <div class="inline" style="margin-top:8px"><input id="if-newav" class="field" placeholder="목록에 없는 아바타 이름" aria-label="새 아바타"><button class="btn sm" id="if-addav">추가</button></div></div>\n    <div><span class="lbl">썸네일 <span class="hint" style="display:inline">(비우면 자동)</span></span><div class="thumbs" id="if-thumb"></div><input id="if-tfile" type="file" accept="image/*" style="margin-top:8px"></div>\n    <label class="switch"><input id="if-ok" type="checkbox" ${it?.broadcast_available ? "checked" : ""}>방송 사용 가능</label>\n    <div class="foot"><button class="btn" id="if-cancel">취소</button><button class="btn primary" id="if-save">${id ? "수정" : "등록"}</button></div></div>`);
     const parts = () => {
       $("if-cats").innerHTML = cats.map((c => `<button class="chip" data-c="${esc(c)}" aria-pressed="${F.cats.includes(c)}">${esc(c)}</button>`)).join("");
-      const allAv = [ ...new Set([ ...avs, ...F.avs ]) ];
+      const allAv = [ ...new Set([ ...avs, ...F.avs ]) ].sort(abc);
       $("if-avs").innerHTML = allAv.map((a => `<button class="chip" data-a="${esc(a)}" aria-pressed="${F.avs.some((x => x.toLowerCase() === a.toLowerCase()))}">${esc(a)}</button>`)).join("");
       $("if-thumb").innerHTML = F.thumbnail ? `<div class="one">${imgTag(F.thumbnail)}<button data-rt aria-label="썸네일 빼기">×</button></div>` : "";
     };
@@ -1894,7 +1899,7 @@ ol.steps b {
       const row = {
         name: name,
         category: F.cats.join(", "),
-        avatar: F.avs.join(", "),
+        avatar: [ ...F.avs ].sort(abc).join(", "),
         thumbnail: F.thumbnail,
         broadcast_available: $("if-ok").checked,
         product_link: link

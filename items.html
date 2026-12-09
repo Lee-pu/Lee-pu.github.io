@@ -270,7 +270,7 @@ select.field {
 <script>
 (async () => {
   "use strict";
-  const {esc: esc, list: list, safe: safe, ko: ko, IMGERR: IMGERR} = LP;
+  const {esc: esc, list: list, safe: safe, ko: ko, abc: abc, IMGERR: IMGERR} = LP;
   const D = await LP.boot("items");
   const $ = id => document.getElementById(id);
   const S = {
@@ -285,7 +285,7 @@ select.field {
     arr.forEach((x => m.has(x.toLowerCase()) || m.set(x.toLowerCase(), x)));
     return [ ...m.values() ].sort(ko);
   };
-  const cats = uniq(D.items.flatMap((i => list(i.category)))), avs = uniq(D.items.flatMap((i => list(i.avatar))));
+  const cats = uniq(D.items.flatMap((i => list(i.category)))), avs = uniq(D.items.flatMap((i => list(i.avatar)))).sort(abc);
   const opt = (arr, all) => `<option value="">${all}</option>` + arr.map((x => `<option>${esc(x)}</option>`)).join("");
   $("n").textContent = D.items.length;
   $("notice").textContent = D.site.items_notice || "";
@@ -315,7 +315,7 @@ select.field {
     const w = $("list").clientWidth || innerWidth;
     return innerWidth <= 640 ? 2 : Math.max(2, Math.floor((w + 16) / (210 + 16)));
   };
-  const card = i => `\n    <article class="it">\n      <a class="th" href="${esc(safe(i.product_link))}" target="_blank" rel="noopener" aria-label="${esc(i.name)} BOOTH에서 보기">${i.thumbnail ? `<img src="${esc(i.thumbnail)}" alt="" loading="lazy" ${IMGERR}>` : ""}</a>\n      <div class="row">${list(i.category).map((c => `<span class="c">${esc(c)}</span>`)).join("")}</div>\n      <h3 class="nm" title="${esc(i.name)}">${esc(i.name)}</h3>\n      ${list(i.avatar).length ? `<div class="row">${list(i.avatar).map((a => `<button class="av" data-av="${esc(a)}">${esc(a)}</button>`)).join("")}</div>` : ""}\n      <div class="row">${i.broadcast_available ? `<span class="ok">방송 가능</span>` : ""}${i.product_link ? `<a class="go" href="${esc(safe(i.product_link))}" target="_blank" rel="noopener">BOOTH →</a>` : ""}</div>\n    </article>`;
+  const card = i => `\n    <article class="it">\n      <a class="th" href="${esc(safe(i.product_link))}" target="_blank" rel="noopener" aria-label="${esc(i.name)} BOOTH에서 보기">${i.thumbnail ? `<img src="${esc(i.thumbnail)}" alt="" loading="lazy" ${IMGERR}>` : ""}</a>\n      <div class="row">${list(i.category).map((c => `<span class="c">${esc(c)}</span>`)).join("")}</div>\n      <h3 class="nm" title="${esc(i.name)}">${esc(i.name)}</h3>\n      ${list(i.avatar).length ? `<div class="row">${list(i.avatar).sort(abc).map((a => `<button class="av" data-av="${esc(a)}">${esc(a)}</button>`)).join("")}</div>` : ""}\n      <div class="row">${i.broadcast_available ? `<span class="ok">방송 가능</span>` : ""}${i.product_link ? `<a class="go" href="${esc(safe(i.product_link))}" target="_blank" rel="noopener">BOOTH →</a>` : ""}</div>\n    </article>`;
   function draw() {
     const q = S.q.toLowerCase(), has = (arr, v) => !v || arr.some((x => x.toLowerCase() === v.toLowerCase()));
     const rows = D.items.filter((i => (!q || i.name.toLowerCase().includes(q)) && has(list(i.category), S.cat) && has(list(i.avatar), S.av) && (!S.ok || i.broadcast_available)));
