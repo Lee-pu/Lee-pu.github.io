@@ -671,13 +671,12 @@
  "items": [
   {
    "id": "c7ab86c1fb",
-   "name": "",
-   "category": "",
-   "avatar": "",
-   "thumbnail": "",
+   "name": "Hello Kuma(10アバター対応)",
+   "category": "Clothes",
+   "avatar": "Milltina",
+   "thumbnail": "assets/img/booth_7953619.webp",
    "broadcast_available": false,
-   "product_link": "https://zz-shop.booth.pm/items/7953619",
-   "pending": true
+   "product_link": "https://zz-shop.booth.pm/items/7953619"
   },
   {
    "id": "0a835c813a",
