@@ -685,6 +685,16 @@
  ],
  "items": [
   {
+   "id": "6dadc02776",
+   "name": "",
+   "category": "Hair",
+   "avatar": "",
+   "thumbnail": "",
+   "broadcast_available": false,
+   "product_link": "https://booth.pm/ko/items/9137471",
+   "pending": true
+  },
+  {
    "id": "c7ab86c1fb",
    "name": "Hello Kuma(10アバター対応)",
    "category": "Clothes",
